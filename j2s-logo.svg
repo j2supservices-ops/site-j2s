@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 440" width="400" height="440">
+  <rect x="14" y="14" width="372" height="412" rx="10" fill="#FFFFFF" stroke="#2B4435" stroke-width="12"/>
+  <!-- horloge -->
+  <circle cx="172" cy="104" r="44" fill="none" stroke="#4F7558" stroke-width="12"/>
+  <path d="M172 78 V104 L190 116" fill="none" stroke="#4F7558" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- coche dans un cadre -->
+  <rect x="196" y="112" width="62" height="56" rx="8" fill="#FFFFFF" stroke="#2B4435" stroke-width="12"/>
+  <path d="M210 140 L224 154 L246 126" fill="none" stroke="#2B4435" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="200" y="310" text-anchor="middle" font-family="Poppins, 'Segoe UI', Arial, sans-serif" font-weight="600" font-size="136" fill="#2B4435" letter-spacing="4">J2S</text>
+  <text x="200" y="372" text-anchor="middle" font-family="Inter, 'Segoe UI', Arial, sans-serif" font-weight="600" font-size="21" fill="#4F7558" letter-spacing="3">SUPPORT &amp; SERVICES</text>
+</svg>
