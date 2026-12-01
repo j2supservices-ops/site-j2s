@@ -80,9 +80,9 @@ header nav .btn{padding:11px 20px;font-size:15px}
 .qui{padding:0 0 96px}
 .qui h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:12px}
 .qui .intro{color:var(--gris);margin:0 0 36px;max-width:60ch}
-.photos{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:20px}
+.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .photos figure{margin:0}
-.photos .img{border-radius:20px;overflow:hidden;aspect-ratio:4/5}
+.photos .img{border-radius:20px;overflow:hidden;height:420px}
 .photos .img img{width:100%;height:100%;object-fit:cover}
 .photos figcaption{margin-top:14px;font-size:15px;color:var(--gris)}
 .photos figcaption b{display:block;color:var(--vert);font-family:Poppins,sans-serif;font-weight:600;font-size:17px}
@@ -139,7 +139,7 @@ footer a{color:var(--gris);margin-left:18px}
  .fil{grid-template-columns:1fr 1fr;row-gap:32px}.fil:before{display:none}
  .charge h2{position:static}
  .liste li{grid-template-columns:1fr;gap:4px}
- .photos{grid-template-columns:1fr 1fr}.photos figure:first-child{grid-column:1/-1}
+ .photos{grid-template-columns:1fr}.photos .img{height:300px}
  .etapes,.offres{grid-template-columns:1fr}
  .contact .boite{padding:32px}.contact .droite{text-align:left}
  header nav{gap:16px}
@@ -196,8 +196,8 @@ footer a{color:var(--gris);margin-left:18px}
 <div class="etape fin"><span class="h">Quand vous voulez</span><h3>Vous validez</h3><p>Un clic, depuis votre téléphone. La demande est notée dans votre suivi.</p></div>
 </div>
 <div class="bilan">
-<div><strong>10 secondes</strong><span>de votre temps, au lieu de 10 minutes à chercher</span></div>
-<div><strong>0 oubli</strong><span>chaque demande est suivie jusqu'à la réponse</span></div>
+<div><strong>1 clic</strong><span>pour vous, au lieu de chercher, joindre et rédiger</span></div>
+<div><strong>Rien d'oublié</strong><span>chaque demande est suivie jusqu'à la réponse</span></div>
 </div>
 </div>
 </section>
@@ -260,7 +260,7 @@ footer a{color:var(--gris);margin-left:18px}
 <p class="intro">Coûts de l'IA, surveillance et bilan mensuel inclus.</p>
 <div class="offres">
 <div class="offre"><h3>Essentiel</h3><p class="pour">1 ou 2 tâches prises en charge</p><p class="prix">149 €<small> HT / mois</small></p><p class="mep">+ installation 390 € HT</p></div>
-<div class="offre mise"><span class="tag">Le plus choisi</span><h3>Gestion</h3><p class="pour">Jusqu'à 5 tâches, dont facturation et relances, avec l'application mobile</p><p class="prix">249 €<small> HT / mois</small></p><p class="mep">+ installation 790 € HT</p></div>
+<div class="offre mise"><span class="tag">Recommandé</span><h3>Gestion</h3><p class="pour">Jusqu'à 5 tâches, dont facturation et relances, avec l'application mobile</p><p class="prix">249 €<small> HT / mois</small></p><p class="mep">+ installation 790 € HT</p></div>
 <div class="offre"><h3>Pilotage</h3><p class="pour">Tâches avancées, une nouvelle chaque trimestre, application complète</p><p class="prix">349 €<small> HT / mois</small></p><p class="mep">+ installation 1 500 € HT</p></div>
 </div>
 <p class="note">Installation à moitié prix avec un engagement de 12 mois. Elle n'est facturée qu'après les 2 semaines de test, si vous continuez. Tâche supplémentaire : sur devis, à partir de 290 € HT.</p>
